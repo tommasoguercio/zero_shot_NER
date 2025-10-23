@@ -1,0 +1,9 @@
+groq
+pandas
+numpy
+matplotlib
+seaborn
+stanza
+spacy
+scikit-learn
+jupyter

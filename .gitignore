@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & artifacts (keep data local)
+NER_dataset.csv
+test_results_checkpoint.json
+*.png
+
+# Logs
+*.log
+
+# Packaging
+build/
+dist/
+*.egg-info/
